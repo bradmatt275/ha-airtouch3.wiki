@@ -1,6 +1,6 @@
 ### Dashboard Example
 
-<img width="539" height="423" alt="image" src="https://github.com/user-attachments/assets/0b44c240-bfed-4bd5-9ee5-bcac91ca7273" />
+<img width="937" height="449" alt="image" src="https://github.com/user-attachments/assets/1bd5c2c9-e2dd-49a8-91cc-9f9f317a0308" />
 
 ### Main AC Unit
 
